@@ -3,25 +3,25 @@
   "name": "Aditya Nair",
   "bio": "Aspiring developer | UI/UX enthusiast | Building, learning, and growing one project at a time.",
   "avatar_url": "https://avatars.githubusercontent.com/u/177934456?v=4",
-  "blog": "https://striveforexcellence.in/",
+  "blog": "a2zcoder404.com",
   "twitter": "zcoder404",
   "public_repos": 8,
   "followers": 9,
   "following": 8,
   "created_at": "2024-08-09T11:13:23Z",
-  "total_code_bytes": 871497,
+  "total_code_bytes": 867866,
   "language_distribution": {
     "TypeScript": {
       "bytes": 341306,
-      "percentage": 39.2
+      "percentage": 39.3
     },
     "HTML": {
-      "bytes": 272679,
-      "percentage": 31.3
+      "bytes": 269048,
+      "percentage": 31.0
     },
     "Python": {
       "bytes": 174208,
-      "percentage": 20.0
+      "percentage": 20.1
     },
     "CSS": {
       "bytes": 42432,
@@ -42,7 +42,7 @@
       "description": "",
       "primary_language": "HTML",
       "languages": {
-        "HTML": 226504,
+        "HTML": 222873,
         "Python": 54668
       },
       "stars": 0,
